@@ -1,0 +1,773 @@
+<!DOCTYPE html><html lang="fr"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>INSIM Blida — Institut International de Management | Accueil</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="2880a0bc68a2051f===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-navy': '#1A3F77',
+        'brand-sky': '#3EA3DF',
+        'brand-terracotta': '#C45A41',
+        'light-primary': '#00295B',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1A3F77',
+        'light-on-primary-container': '#EDF0FF',
+        'light-secondary': '#006491',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#E6F2FF',
+        'light-on-secondary-container': '#001E2F',
+        'light-tertiary': '#A03F29',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFEDE9',
+        'light-on-tertiary-container': '#3D0600',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFFFFF',
+        'light-on-background': '#111C2A',
+        'light-surface': '#F8F9FF',
+        'light-surface-dim': '#CFDBEE',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#EFF4FF',
+        'light-surface-container': '#E5EEFF',
+        'light-surface-container-high': '#DEE9FC',
+        'light-surface-container-highest': '#D8E3F6',
+        'light-on-surface': '#111C2A',
+        'light-surface-variant': '#E0E2ED',
+        'light-on-surface-variant': '#434750',
+        'light-outline': '#747781',
+        'light-outline-variant': '#C4C6D1',
+        'light-inverse-surface': '#111C2A',
+        'light-inverse-on-surface': '#EAF1FF',
+        'light-inverse-primary': '#ACC7FF',
+        'dark-primary': '#ACC7FF',
+        'dark-on-primary': '#012F66',
+        'dark-primary-container': '#1A3F77',
+        'dark-on-primary-container': '#EDF0FF',
+        'dark-secondary': '#8ACEFF',
+        'dark-on-secondary': '#00344E',
+        'dark-secondary-container': '#004B6F',
+        'dark-on-secondary-container': '#E6F2FF',
+        'dark-tertiary': '#FFB4A3',
+        'dark-on-tertiary': '#611201',
+        'dark-tertiary-container': '#77220E',
+        'dark-on-tertiary-container': '#FFEDE9',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#091421',
+        'dark-on-background': '#D8E3F6',
+        'dark-surface': '#091421',
+        'dark-surface-dim': '#091421',
+        'dark-surface-bright': '#2F3A49',
+        'dark-surface-container-lowest': '#040F1C',
+        'dark-surface-container-low': '#111C2A',
+        'dark-surface-container': '#15202E',
+        'dark-surface-container-high': '#202B39',
+        'dark-surface-container-highest': '#2B3544',
+        'dark-on-surface': '#D8E3F6',
+        'dark-surface-variant': '#434750',
+        'dark-on-surface-variant': '#C4C6D1',
+        'dark-outline': '#8D909B',
+        'dark-outline-variant': '#434750',
+        'dark-inverse-surface': '#D8E3F6',
+        'dark-inverse-on-surface': '#111C2A',
+        'dark-inverse-primary': '#3D5E98',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Manrope"', 'sans-serif'],
+        'headline': ['"Manrope"', 'sans-serif'],
+        'title': ['"Manrope"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'display-md': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['17px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.4px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="min-h-screen bg-light-background text-light-on-background font-body antialiased">
+
+  <!-- Concept Notice & Institutional Info Bar -->
+  <div class="bg-light-primary text-light-on-primary border-b border-light-primary-container">
+    <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl py-gutter-sm flex flex-col sm:flex-row sm:items-center sm:justify-between gap-gutter-xs">
+      <p class="text-body-sm text-light-on-primary-container"><br></p>
+      <div class="flex flex-wrap items-center gap-gutter-md text-body-sm text-light-on-primary">
+        <a href="tel:0560041698" class="inline-flex items-center gap-gutter-xs hover:text-light-inverse-primary transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-body-md" aria-hidden="true">call</span>
+          <span data-design-text-token="body-sm" class="tabular-nums">0560 04 16 98 / 0560 04 16 94</span>
+        </a>
+        <a href="mailto:insim.blida@gmail.com" class="inline-flex items-center gap-gutter-xs hover:text-light-inverse-primary transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-body-md" aria-hidden="true">mail</span>
+          <span data-design-text-token="body-sm">insim.blida@gmail.com</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Sticky Header -->
+  <header class="sticky top-0 z-40 bg-light-background border-b border-light-outline-variant">
+    <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl h-20 flex items-center justify-between gap-gutter-lg">
+      <!-- Brand Mark (Official INSIM Logo) -->
+      <a href="#accueil" class="flex items-center gap-gutter-sm shrink-0 focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary rounded">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrAUZZ_P5AOzcxP0rgw8PiW52FkJHaUZcmzzgS6uXC2cnjnhWd7Dje32gg2SS8Tpjkx1kk4ZuBoqwTCO5LhOBTKwpacw2ucd8GU8NIenYD4fl0lCrVpPY7YG9baxWZVI6pglH-jwA1Odg2MsIPvHrTBPy53aQ6QA1f_l9zpVxnQme0JEpjAhyyRK5rZoURISnVeGuwWVBVAG8cKVy4qh9Vrn9QN2fVbjT_gn7FO03MaL9CtCOcAtas9ga3U" alt="INSIM Business School — Campus de Blida" class="h-12 w-auto object-contain" data-stitch-original-src="e47ab48ff5df98b1===../../uploads/480706563_1059363556235737_8142920126947-54da7a.jpg">
+        <div class="hidden sm:flex flex-col border-l border-light-outline-variant pl-gutter-sm">
+          <span class="font-headline text-label-lg text-light-primary" data-design-text-token="label-lg">INSIM Blida</span>
+          <span class="font-body text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Campus de Blida</span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav aria-label="Navigation principale" class="hidden lg:flex items-center gap-gutter-md xl:gap-gutter-lg whitespace-nowrap">
+        <a href="#accueil" class="font-label text-label-lg text-light-primary border-b-2 border-light-primary py-1" data-design-text-token="label-lg">Accueil</a>
+        <a href="#institut" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change py-1" data-design-text-token="label-lg">L&#39;Institut</a>
+
+        <!-- Dropdown: Nos formations -->
+        <div class="relative" id="nav-dropdown-wrapper">
+          <button type="button" id="nav-dropdown-btn" aria-expanded="false" aria-controls="nav-dropdown-menu" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change py-1">
+            <span data-design-text-token="label-lg">Nos formations</span>
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">expand_more</span>
+          </button>
+          <div id="nav-dropdown-menu" class="hidden absolute left-0 top-full mt-2 w-72 rounded-md bg-light-surface-container-lowest border border-light-outline-variant shadow-lg p-gutter-sm z-50">
+            <div class="grid grid-cols-1 gap-gutter-xs">
+              <a href="#formations" class="px-3 py-2 rounded text-body-sm font-medium text-light-on-surface hover:bg-light-surface-container-low hover:text-light-primary transition-colors duration-state-change">Management et Gestion</a>
+              <a href="#formations" class="px-3 py-2 rounded text-body-sm font-medium text-light-on-surface hover:bg-light-surface-container-low hover:text-light-primary transition-colors duration-state-change">Finance et Comptabilité</a>
+              <a href="#formations" class="px-3 py-2 rounded text-body-sm font-medium text-light-on-surface hover:bg-light-surface-container-low hover:text-light-primary transition-colors duration-state-change">Commerce International</a>
+              <a href="#formations" class="px-3 py-2 rounded text-body-sm font-medium text-light-on-surface hover:bg-light-surface-container-low hover:text-light-primary transition-colors duration-state-change">Marketing</a>
+              <a href="#formations" class="px-3 py-2 rounded text-body-sm font-medium text-light-on-surface hover:bg-light-surface-container-low hover:text-light-primary transition-colors duration-state-change">Ressources Humaines</a>
+              <a href="#formations" class="px-3 py-2 rounded text-body-sm font-medium text-light-on-surface hover:bg-light-surface-container-low hover:text-light-primary transition-colors duration-state-change">Informatique</a>
+              <a href="#formations" class="px-3 py-2 rounded text-body-sm font-medium text-light-on-surface hover:bg-light-surface-container-low hover:text-light-primary transition-colors duration-state-change">Banque et Assurance</a>
+              <a href="#formations" class="px-3 py-2 rounded text-body-sm font-medium text-light-on-surface hover:bg-light-surface-container-low hover:text-light-primary transition-colors duration-state-change">HSE</a>
+            </div>
+          </div>
+        </div>
+
+        <a href="#entreprises" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change py-1" data-design-text-token="label-lg">Formation en entreprise</a>
+        <a href="#campus" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change py-1" data-design-text-token="label-lg">Vie de l&#39;institut</a>
+        <a href="#actualites" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change py-1" data-design-text-token="label-lg">Actualités</a>
+        <a href="#contact" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change py-1" data-design-text-token="label-lg">Contact</a>
+      </nav>
+
+      <!-- Desktop Header CTA + Mobile Menu Toggle -->
+      <div class="flex items-center gap-gutter-sm shrink-0">
+        <a href="#inscription" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="hidden sm:inline-flex items-center justify-center gap-gutter-sm px-6 py-3 rounded bg-light-primary text-light-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+          <span data-design-text-token="label-lg">Pré-inscription</span>
+        </a>
+
+        <button id="mobile-menu-toggle" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="mobile-nav-drawer" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-nav-drawer" class="hidden lg:hidden border-t border-light-outline-variant bg-light-background px-gutter-md py-gutter-md">
+      <nav aria-label="Navigation mobile" class="flex flex-col gap-gutter-sm">
+        <a href="#accueil" class="px-3 py-2 rounded bg-light-surface-container-low font-label text-label-lg text-light-primary">Accueil</a>
+        <a href="#institut" class="px-3 py-2 rounded font-label text-label-lg text-light-on-surface hover:bg-light-surface-container-low">L&#39;Institut</a>
+        <a href="#formations" class="px-3 py-2 rounded font-label text-label-lg text-light-on-surface hover:bg-light-surface-container-low">Nos formations</a>
+        <a href="#entreprises" class="px-3 py-2 rounded font-label text-label-lg text-light-on-surface hover:bg-light-surface-container-low">Formation en entreprise</a>
+        <a href="#campus" class="px-3 py-2 rounded font-label text-label-lg text-light-on-surface hover:bg-light-surface-container-low">Vie de l&#39;institut</a>
+        <a href="#actualites" class="px-3 py-2 rounded font-label text-label-lg text-light-on-surface hover:bg-light-surface-container-low">Actualités</a>
+        <a href="#contact" class="px-3 py-2 rounded font-label text-label-lg text-light-on-surface hover:bg-light-surface-container-low">Contact</a>
+        <a href="#inscription" class="mt-2 inline-flex items-center justify-center px-5 py-3 rounded bg-light-primary text-light-on-primary font-label text-label-lg">Pré-inscription</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="accueil">
+
+    <!-- 1. HERO SECTION -->
+    <section class="bg-light-surface border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl py-12 lg:py-20">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <div class="lg:col-span-7 flex flex-col gap-gutter-lg">
+            <div class="inline-flex items-center gap-gutter-sm self-start">
+              <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center px-3 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-md">
+                <span data-design-text-token="label-md">Institut International de Management — Blida</span>
+              </span>
+            </div>
+
+            <h1 class="font-display text-display-lg-mobile lg:text-display-lg text-light-on-surface text-balance" data-design-text-token="display-lg">
+              Construisez votre avenir avec une formation tournée vers le monde professionnel.
+            </h1>
+
+            <p class="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-lg">
+              INSIM Blida accompagne les étudiants et les professionnels dans le développement de leurs compétences à travers des formations adaptées aux exigences du monde du travail.
+            </p>
+
+            <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
+              <a href="#formations" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-6 py-3 rounded bg-light-primary text-light-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+                <span data-design-text-token="label-lg">Découvrir nos formations</span>
+              </a>
+
+              <a href="#contact" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm px-6 py-3 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+                <span data-design-text-token="label-lg">Nous contacter</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="lg:col-span-5">
+            <div class="rounded-md overflow-hidden border border-light-outline-variant bg-light-surface-container-lowest shadow-sm">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCKg5OtSg4TsXuZXH7RDKkOsrUWcZ0JyXTjd7pSg0v1hpdv5uvunNNlMWNsP8CrxxZk6lDstwtW18xGgcSq4J5VxdPExchl_kKeUCGoNWg7r2gXq6vCl9Bn05naY-LWQC3uK_kF3Igs9pZHIoL2vHM8mjyeCSk_92y7NCML-b7vMb2zUnqcuncnLHn3WLb2GFbBL8XhhCfNWRBaxbzxr3Tjo9mobM_tVIiC8jcYdBZdOcs6tg" alt="Étudiants et apprenants lors d&#39;un séminaire de management à INSIM Blida" class="w-full h-72 sm:h-96 lg:h-[420px] object-cover" data-stitch-original-src="d1505730c4983d1e===../../images/hero_campus.jpg">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. INTRODUCTION TO INSIM BLIDA -->
+    <section id="institut" class="py-16 lg:py-20 bg-light-background">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+          <div class="lg:col-span-5 flex flex-col gap-gutter-sm">
+            <span class="font-label text-label-md text-light-tertiary uppercase tracking-wider" data-design-text-token="label-md">L&#39;Institut</span>
+            <h2 class="font-headline text-display-md-mobile lg:text-display-md text-light-on-surface text-balance" data-design-text-token="display-md">
+              Un pôle de formation en management ancré à Blida.
+            </h2>
+          </div>
+          <div class="lg:col-span-7 flex flex-col gap-gutter-md">
+            <p class="font-body text-body-lg text-light-on-surface-variant text-pretty" data-design-text-token="body-lg">
+              Affilié au réseau INSIM, l&#39;Institut International de Management de Blida développe des parcours de formation initiale, de perfectionnement professionnel et de conseil destinés aux futurs cadres, managers et organisations de la région.
+            </p>
+            <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+              Situé au 23, Avenue 11 Décembre 1960 à Ben Boulaid (Blida), le campus met l&#39;accent sur la maîtrise des outils de gestion, l&#39;ouverture internationale et l&#39;adéquation concrète avec les réalités de l&#39;entreprise.
+            </p>
+            <div class="pt-gutter-xs">
+              <a href="#institut" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-primary hover:text-light-secondary transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">Découvrir l&#39;institut et notre approche</span>
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_forward</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. MAIN EDUCATIONAL PROGRAMS & FEATURED TRAINING CATEGORIES -->
+    <section id="formations" class="py-16 lg:py-20 bg-light-surface border-y border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl flex flex-col gap-gutter-xl">
+        <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-gutter-md">
+          <div class="flex flex-col gap-gutter-sm max-w-2xl">
+            <span class="font-label text-label-md text-light-secondary uppercase tracking-wider" data-design-text-token="label-md">Catalogue des formations</span>
+            <h2 class="font-headline text-display-md-mobile lg:text-display-md text-light-on-surface text-balance" data-design-text-token="display-md">
+              Huit domaines de formation structurés pour l&#39;entreprise.
+            </h2>
+          </div>
+          <a href="#inscription" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-primary hover:text-light-secondary transition-colors duration-state-change shrink-0">
+            <span data-design-text-token="label-lg">Voir tout le catalogue</span>
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_forward</span>
+          </a>
+        </div>
+
+        <!-- Interactive Category Filters -->
+        <div class="flex flex-wrap items-center gap-gutter-sm" role="tablist" aria-label="Filtrer les formations par domaine">
+          <button type="button" data-filter="all" class="filter-pill px-4 py-2 rounded-full bg-light-primary text-light-on-primary font-label text-label-md transition-colors duration-state-change">Tous les domaines</button>
+          <button type="button" data-filter="management" class="filter-pill px-4 py-2 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface-variant hover:border-light-primary font-label text-label-md transition-colors duration-state-change">Management &amp; Gestion</button>
+          <button type="button" data-filter="finance" class="filter-pill px-4 py-2 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface-variant hover:border-light-primary font-label text-label-md transition-colors duration-state-change">Finance &amp; Banque</button>
+          <button type="button" data-filter="commerce" class="filter-pill px-4 py-2 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface-variant hover:border-light-primary font-label text-label-md transition-colors duration-state-change">Commerce &amp; Marketing</button>
+          <button type="button" data-filter="tech" class="filter-pill px-4 py-2 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface-variant hover:border-light-primary font-label text-label-md transition-colors duration-state-change">RH, IT &amp; HSE</button>
+        </div>
+
+        <!-- 8 Training Category Cards (4 cols desktop, 2 cols tablet, 1 col mobile) -->
+        <div id="programs-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+          <!-- Card 1: Management et Gestion -->
+          <article data-category="management" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="program-card h-full flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-md bg-light-surface-container-lowest border border-light-outline-variant transition-colors duration-state-change hover:border-light-primary">
+            <div class="flex flex-col gap-gutter-sm">
+              <span class="inline-flex self-start px-3 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container text-label-md font-label" data-design-text-token="label-md">Management</span>
+              <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Management et Gestion</h3>
+              <p class="text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Pilotage d&#39;organisation, stratégie d&#39;entreprise et conduite de projets opérationnels.</p>
+            </div>
+            <footer class="pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between">
+              <a href="#inscription" class="inline-flex items-center gap-gutter-xs text-label-lg font-label text-light-primary hover:text-light-secondary transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">En savoir plus</span>
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_forward</span>
+              </a>
+            </footer>
+          </article>
+
+          <!-- Card 2: Finance et Comptabilité -->
+          <article data-category="finance" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="program-card h-full flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-md bg-light-surface-container-lowest border border-light-outline-variant transition-colors duration-state-change hover:border-light-primary">
+            <div class="flex flex-col gap-gutter-sm">
+              <span class="inline-flex self-start px-3 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container text-label-md font-label" data-design-text-token="label-md">Finance</span>
+              <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Finance et Comptabilité</h3>
+              <p class="text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Analyse financière, contrôle de gestion, fiscalité et normes comptables appliquées.</p>
+            </div>
+            <footer class="pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between">
+              <a href="#inscription" class="inline-flex items-center gap-gutter-xs text-label-lg font-label text-light-primary hover:text-light-secondary transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">En savoir plus</span>
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_forward</span>
+              </a>
+            </footer>
+          </article>
+
+          <!-- Card 3: Commerce International -->
+          <article data-category="commerce" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="program-card h-full flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-md bg-light-surface-container-lowest border border-light-outline-variant transition-colors duration-state-change hover:border-light-primary">
+            <div class="flex flex-col gap-gutter-sm">
+              <span class="inline-flex self-start px-3 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container text-label-md font-label" data-design-text-token="label-md">Commerce</span>
+              <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Commerce International</h3>
+              <p class="text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Opérations d&#39;import-export, logistique internationale, douanes et négociation.</p>
+            </div>
+            <footer class="pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between">
+              <a href="#inscription" class="inline-flex items-center gap-gutter-xs text-label-lg font-label text-light-primary hover:text-light-secondary transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">En savoir plus</span>
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_forward</span>
+              </a>
+            </footer>
+          </article>
+
+          <!-- Card 4: Marketing -->
+          <article data-category="commerce" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="program-card h-full flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-md bg-light-surface-container-lowest border border-light-outline-variant transition-colors duration-state-change hover:border-light-primary">
+            <div class="flex flex-col gap-gutter-sm">
+              <span class="inline-flex self-start px-3 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container text-label-md font-label" data-design-text-token="label-md">Marketing</span>
+              <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Marketing</h3>
+              <p class="text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Stratégie de marque, marketing digital, études de marché et développement commercial.</p>
+            </div>
+            <footer class="pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between">
+              <a href="#inscription" class="inline-flex items-center gap-gutter-xs text-label-lg font-label text-light-primary hover:text-light-secondary transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">En savoir plus</span>
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_forward</span>
+              </a>
+            </footer>
+          </article>
+
+          <!-- Card 5: Ressources Humaines -->
+          <article data-category="tech" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="program-card h-full flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-md bg-light-surface-container-lowest border border-light-outline-variant transition-colors duration-state-change hover:border-light-primary">
+            <div class="flex flex-col gap-gutter-sm">
+              <span class="inline-flex self-start px-3 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container text-label-md font-label" data-design-text-token="label-md">RH</span>
+              <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Ressources Humaines</h3>
+              <p class="text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Recrutement, gestion des compétences, droit du travail et administration du personnel.</p>
+            </div>
+            <footer class="pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between">
+              <a href="#inscription" class="inline-flex items-center gap-gutter-xs text-label-lg font-label text-light-primary hover:text-light-secondary transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">En savoir plus</span>
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_forward</span>
+              </a>
+            </footer>
+          </article>
+
+          <!-- Card 6: Informatique -->
+          <article data-category="tech" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="program-card h-full flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-md bg-light-surface-container-lowest border border-light-outline-variant transition-colors duration-state-change hover:border-light-primary">
+            <div class="flex flex-col gap-gutter-sm">
+              <span class="inline-flex self-start px-3 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container text-label-md font-label" data-design-text-token="label-md">Informatique</span>
+              <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Informatique</h3>
+              <p class="text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Systèmes d&#39;information, outils numériques de gestion et transformation digitale.</p>
+            </div>
+            <footer class="pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between">
+              <a href="#inscription" class="inline-flex items-center gap-gutter-xs text-label-lg font-label text-light-primary hover:text-light-secondary transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">En savoir plus</span>
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_forward</span>
+              </a>
+            </footer>
+          </article>
+
+          <!-- Card 7: Banque et Assurance -->
+          <article data-category="finance" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="program-card h-full flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-md bg-light-surface-container-lowest border border-light-outline-variant transition-colors duration-state-change hover:border-light-primary">
+            <div class="flex flex-col gap-gutter-sm">
+              <span class="inline-flex self-start px-3 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container text-label-md font-label" data-design-text-token="label-md">Banque</span>
+              <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Banque et Assurance</h3>
+              <p class="text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Opérations bancaires, gestion des risques, produits d&#39;assurance et relation client.</p>
+            </div>
+            <footer class="pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between">
+              <a href="#inscription" class="inline-flex items-center gap-gutter-xs text-label-lg font-label text-light-primary hover:text-light-secondary transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">En savoir plus</span>
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_forward</span>
+              </a>
+            </footer>
+          </article>
+
+          <!-- Card 8: HSE -->
+          <article data-category="tech" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="program-card h-full flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-md bg-light-surface-container-lowest border border-light-outline-variant transition-colors duration-state-change hover:border-light-primary">
+            <div class="flex flex-col gap-gutter-sm">
+              <span class="inline-flex self-start px-3 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container text-label-md font-label" data-design-text-token="label-md">HSE</span>
+              <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Management HSE</h3>
+              <p class="text-body-md text-light-on-surface-variant text-balance" data-design-text-token="body-md">Hygiène, sécurité, environnement et prévention des risques en entreprise.</p>
+            </div>
+            <footer class="pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between">
+              <a href="#inscription" class="inline-flex items-center gap-gutter-xs text-label-lg font-label text-light-primary hover:text-light-secondary transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">En savoir plus</span>
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_forward</span>
+              </a>
+            </footer>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. WHY CHOOSE INSIM -->
+    <section class="py-16 lg:py-20 bg-light-background">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl flex flex-col gap-gutter-xl">
+        <div class="max-w-2xl flex flex-col gap-gutter-sm">
+          <span class="font-label text-label-md text-light-tertiary uppercase tracking-wider" data-design-text-token="label-md">Nos engagements</span>
+          <h2 class="font-headline text-display-md-mobile lg:text-display-md text-light-on-surface text-balance" data-design-text-token="display-md">
+            Pourquoi choisir INSIM Blida.
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg">
+          <div class="p-gutter-lg rounded-md bg-light-surface-container-low border border-light-outline-variant flex items-start gap-gutter-md">
+            <span class="material-symbols-outlined text-headline-lg text-light-primary shrink-0" aria-hidden="true">work</span>
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Formations orientées employabilité</h3>
+              <p class="text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Des contenus pédagogiques conçus autour des compétences concrètes recherchées par les entreprises algériennes et internationales.</p>
+            </div>
+          </div>
+
+          <div class="p-gutter-lg rounded-md bg-light-surface-container-low border border-light-outline-variant flex items-start gap-gutter-md">
+            <span class="material-symbols-outlined text-headline-lg text-light-primary shrink-0" aria-hidden="true">hub</span>
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Appartenance au groupe INSIM</h3>
+              <p class="text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Le campus de Blida s&#39;inscrit dans la continuité méthodologique et l&#39;exigence académique du réseau INSIM.</p>
+            </div>
+          </div>
+
+          <div class="p-gutter-lg rounded-md bg-light-surface-container-low border border-light-outline-variant flex items-start gap-gutter-md">
+            <span class="material-symbols-outlined text-headline-lg text-light-primary shrink-0" aria-hidden="true">groups</span>
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Encadrement de proximité</h3>
+              <p class="text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Un suivi attentif des apprenants, combinant apports théoriques structurés et mises en situation pratiques.</p>
+            </div>
+          </div>
+
+          <div class="p-gutter-lg rounded-md bg-light-surface-container-low border border-light-outline-variant flex items-start gap-gutter-md">
+            <span class="material-symbols-outlined text-headline-lg text-light-primary shrink-0" aria-hidden="true">corporate_fare</span>
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Passerelle avec les organisations</h3>
+              <p class="text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Une double vocation dédiée autant aux étudiants qu&#39;aux entreprises souhaitant renforcer le capital humain de leurs équipes.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. CORPORATE TRAINING SECTION (B2B) -->
+    <section id="entreprises" class="py-16 lg:py-20 bg-light-surface border-y border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <div class="lg:col-span-6 order-2 lg:order-1">
+            <div class="rounded-md overflow-hidden border border-light-outline-variant bg-light-surface-container-lowest shadow-sm">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDNr_JPG-S2g3oHZB4hHOub55qhjEMErbft1svDMMBtx6j2XmD1JUGhikeeRAIHMjHhAVS3p4963edrxrRg5dIpEL3U6UHwYsk-SufIJr3LvcKFnwMV83J-QIXewlRAboeNUisEXXaN6TlR3Jv66sKk0ETN7lEur0AYf-xbAETgFxqJf-w4A4u0Gw2G_9tXnYMykC0pazEg0vC-tECITrhnZZ6DEq6bF3dI4JbyBBRJ2qjG-lJ0HJxTNiAZ" alt="Séminaire de formation continue pour cadres et dirigeants d&#39;entreprise" class="w-full h-72 sm:h-96 object-cover" data-stitch-original-src="84e85d17c058b13c===../../images/corporate_training.jpg">
+            </div>
+          </div>
+
+          <div class="lg:col-span-6 order-1 lg:order-2 flex flex-col gap-gutter-md">
+            <span class="font-label text-label-md text-light-secondary uppercase tracking-wider" data-design-text-token="label-md">Formation en entreprise</span>
+            <h2 class="font-headline text-display-md-mobile lg:text-display-md text-light-on-surface text-balance" data-design-text-token="display-md">
+              Développez les compétences de vos équipes.
+            </h2>
+            <p class="font-body text-body-lg text-light-on-surface-variant text-pretty" data-design-text-token="body-lg">
+              INSIM Blida accompagne les directions des ressources humaines et les dirigeants à travers des programmes de formation continue, des séminaires thématiques et des dispositifs sur mesure.
+            </p>
+            <ul class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-sm py-gutter-xs">
+              <li class="flex items-center gap-gutter-sm text-body-md text-light-on-surface">
+                <span class="material-symbols-outlined text-title-lg text-light-secondary" aria-hidden="true">check_circle</span>
+                <span data-design-text-token="body-md">Formation professionnelle continue</span>
+              </li>
+              <li class="flex items-center gap-gutter-sm text-body-md text-light-on-surface">
+                <span class="material-symbols-outlined text-title-lg text-light-secondary" aria-hidden="true">check_circle</span>
+                <span data-design-text-token="body-md">Séminaires et ateliers</span>
+              </li>
+              <li class="flex items-center gap-gutter-sm text-body-md text-light-on-surface">
+                <span class="material-symbols-outlined text-title-lg text-light-secondary" aria-hidden="true">check_circle</span>
+                <span data-design-text-token="body-md">Programmes sur mesure</span>
+              </li>
+              <li class="flex items-center gap-gutter-sm text-body-md text-light-on-surface">
+                <span class="material-symbols-outlined text-title-lg text-light-secondary" aria-hidden="true">check_circle</span>
+                <span data-design-text-token="body-md">Accompagnement et conseil</span>
+              </li>
+            </ul>
+            <div class="pt-gutter-xs">
+              <a href="#contact" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-6 py-3 rounded bg-light-primary text-light-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary-container">
+                <span data-design-text-token="label-lg">Demander une consultation</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. STUDENT EXPERIENCE & CAMPUS LIFE -->
+    <section id="campus" class="py-16 lg:py-20 bg-light-background">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <div class="lg:col-span-6 flex flex-col gap-gutter-md">
+            <span class="font-label text-label-md text-light-tertiary uppercase tracking-wider" data-design-text-token="label-md">Vie de l&#39;institut</span>
+            <h2 class="font-headline text-display-md-mobile lg:text-display-md text-light-on-surface text-balance" data-design-text-token="display-md">
+              Un cadre d&#39;apprentissage structuré au cœur de Blida.
+            </h2>
+            <p class="font-body text-body-lg text-light-on-surface-variant text-pretty" data-design-text-token="body-lg">
+              Au-delà des cours, la vie sur le campus favorise les échanges entre étudiants, la participation à des conférences thématiques et la préparation progressive à l&#39;intégration professionnelle.
+            </p>
+            <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+              Le projet inclut également une vision d&#39;évolution vers un espace numérique étudiant dédié (consultation d&#39;emploi du temps, ressources pédagogiques et suivi académique).
+            </p>
+          </div>
+          <div class="lg:col-span-6">
+            <div class="rounded-md overflow-hidden border border-light-outline-variant bg-light-surface-container-lowest shadow-sm">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrC7XyjOY-EGq7txXTPcp7imBtYnP8Lx6w-406AwyxQSvVGF8eFFf6Vz4CS6VVtv-DDOxnxs7JbUbgCHb3qt6mksfzogwTgLV22wc0z32c7-735EfDGXzzsrcfVEcObgy1BCaUbwMGBLKyUcUIzE5QdKAN9pwnCDxqW847qYVKEsUBvbZQHCB_XdloE0pfcALqTKvbFKNoUDWm9jQkiOwJ4yYEZfdgUgdGkw6_gg--ek1eKrxg" alt="Étudiants collaborant dans un espace d&#39;étude moderne sur le campus" class="w-full h-72 sm:h-96 object-cover" data-stitch-original-src="c96c1f82d0b56350===../../images/campus_life.jpg">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. LATEST NEWS & EVENTS -->
+    <section id="actualites" class="py-16 lg:py-20 bg-light-surface border-t border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl flex flex-col gap-gutter-xl">
+        <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-gutter-md">
+          <div class="flex flex-col gap-gutter-sm">
+            <span class="font-label text-label-md text-light-secondary uppercase tracking-wider" data-design-text-token="label-md">Actualités &amp; Événements</span>
+            <h2 class="font-headline text-display-md-mobile lg:text-display-md text-light-on-surface text-balance" data-design-text-token="display-md">
+              Temps forts et annonces du campus.
+            </h2>
+          </div>
+          <span class="text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Exemples éditoriaux — contenus à valider avec INSIM Blida</span>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+          <!-- News Card 1 -->
+          <a href="#actualites" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group h-full flex flex-col rounded-md overflow-hidden bg-light-surface-container-lowest border border-light-outline-variant transition-colors duration-state-change hover:border-light-primary">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDxoUYcak6yRVYTz_hHX_hJ2rphb4hki4iAYhxN-DpaC2mT3tWUD0t45rqnpOl0AsOOrc_BsIoMoEXScTO53zVJOaGtqcTsZgo0s99wAC6fWuqFCPPJ9CU9JypIHN18l2eMLdBu9tDlLuBKJ9CGvVG3ZWxzVvdrKUrHxzZbpRsIJYBAeqYFBhQknw_rr0W7CeWFXr64aYKqlzzXFgkvhVv8x0fLatRW6sL1FT4NB9ts8UNkRw6i" alt="Conférence et séminaire professionnel à l&#39;institut" class="w-full h-48 object-cover" data-stitch-original-src="e58294fac758645e===../../images/news_seminar.jpg">
+            <div class="p-gutter-lg flex flex-col gap-gutter-sm flex-1">
+              <span class="text-label-md font-label text-light-tertiary" data-design-text-token="label-md">Conférence • Exemple</span>
+              <h3 class="font-title text-title-lg text-light-on-surface group-hover:text-light-primary transition-colors duration-state-change" data-design-text-token="title-lg">Rencontre autour du management et de l&#39;insertion professionnelle</h3>
+              <p class="text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Espace éditorial prévu pour relayer les conférences, tables rondes et interventions d&#39;experts sur le campus.</p>
+            </div>
+          </a>
+
+          <!-- News Card 2 -->
+          <a href="#actualites" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group h-full flex flex-col rounded-md overflow-hidden bg-light-surface-container-lowest border border-light-outline-variant transition-colors duration-state-change hover:border-light-primary">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDNr_JPG-S2g3oHZB4hHOub55qhjEMErbft1svDMMBtx6j2XmD1JUGhikeeRAIHMjHhAVS3p4963edrxrRg5dIpEL3U6UHwYsk-SufIJr3LvcKFnwMV83J-QIXewlRAboeNUisEXXaN6TlR3Jv66sKk0ETN7lEur0AYf-xbAETgFxqJf-w4A4u0Gw2G_9tXnYMykC0pazEg0vC-tECITrhnZZ6DEq6bF3dI4JbyBBRJ2qjG-lJ0HJxTNiAZ" alt="Atelier de formation en entreprise" class="w-full h-48 object-cover" data-stitch-original-src="84e85d17c058b13c===../../images/corporate_training.jpg">
+            <div class="p-gutter-lg flex flex-col gap-gutter-sm flex-1">
+              <span class="text-label-md font-label text-light-secondary" data-design-text-token="label-md">Séminaire • Exemple</span>
+              <h3 class="font-title text-title-lg text-light-on-surface group-hover:text-light-primary transition-colors duration-state-change" data-design-text-token="title-lg">Ateliers de perfectionnement pour les cadres et responsables RH</h3>
+              <p class="text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Présentation des sessions inter-entreprises et des cycles courts organisés à Blida.</p>
+            </div>
+          </a>
+
+          <!-- News Card 3 -->
+          <a href="#actualites" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group h-full flex flex-col rounded-md overflow-hidden bg-light-surface-container-lowest border border-light-outline-variant transition-colors duration-state-change hover:border-light-primary">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrC7XyjOY-EGq7txXTPcp7imBtYnP8Lx6w-406AwyxQSvVGF8eFFf6Vz4CS6VVtv-DDOxnxs7JbUbgCHb3qt6mksfzogwTgLV22wc0z32c7-735EfDGXzzsrcfVEcObgy1BCaUbwMGBLKyUcUIzE5QdKAN9pwnCDxqW847qYVKEsUBvbZQHCB_XdloE0pfcALqTKvbFKNoUDWm9jQkiOwJ4yYEZfdgUgdGkw6_gg--ek1eKrxg" alt="Activités étudiantes sur le campus" class="w-full h-48 object-cover" data-stitch-original-src="c96c1f82d0b56350===../../images/campus_life.jpg">
+            <div class="p-gutter-lg flex flex-col gap-gutter-sm flex-1">
+              <span class="text-label-md font-label text-light-primary" data-design-text-token="label-md">Annonce • Exemple</span>
+              <h3 class="font-title text-title-lg text-light-on-surface group-hover:text-light-primary transition-colors duration-state-change" data-design-text-token="title-lg">Ouverture des demandes d&#39;information et pré-inscriptions</h3>
+              <p class="text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Communiqué type dédié aux calendriers de rentrée, modalités d&#39;admission et journées d&#39;accueil.</p>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. REGISTRATION CTA SECTION -->
+    <section id="inscription" class="py-16 lg:py-20 bg-light-primary text-light-on-primary">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl flex flex-col lg:flex-row lg:items-center lg:justify-between gap-gutter-xl">
+        <div class="flex flex-col gap-gutter-sm max-w-2xl">
+          <h2 class="font-headline text-display-md-mobile lg:text-display-md text-light-on-primary text-balance" data-design-text-token="display-md">
+            Prêt à rejoindre INSIM Blida ou à former vos équipes ?
+          </h2>
+          <p class="font-body text-body-lg text-light-on-primary-container text-pretty" data-design-text-token="body-lg">
+            Échangez avec notre équipe pédagogique pour obtenir le programme détaillé, les conditions d&#39;admission ou une proposition de formation sur mesure.
+          </p>
+        </div>
+        <div class="flex flex-wrap items-center gap-gutter-md shrink-0">
+          <a href="#contact" class="inline-flex items-center justify-center gap-gutter-sm px-6 py-3.5 rounded bg-light-surface-container-lowest text-light-primary font-label text-label-lg hover:bg-light-surface-container-low transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Envoyer ma demande d&#39;inscription</span>
+          </a>
+          <a href="tel:0560041698" class="inline-flex items-center justify-center gap-gutter-sm px-6 py-3.5 rounded border border-light-on-primary-container text-light-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">call</span>
+            <span data-design-text-token="label-lg" class="tabular-nums">0560 04 16 98</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- 9. PROFESSIONAL FOOTER -->
+  <footer id="contact" class="bg-light-inverse-surface text-light-inverse-on-surface border-t border-light-outline-variant">
+    <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl py-14">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter-xl">
+        <!-- Column 1: Brand & Address -->
+        <div class="flex flex-col gap-gutter-md">
+          <div class="inline-flex items-center gap-gutter-sm bg-light-surface-container-lowest px-3 py-2 rounded self-start">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAUZZ_P5AOzcxP0rgw8PiW52FkJHaUZcmzzgS6uXC2cnjnhWd7Dje32gg2SS8Tpjkx1kk4ZuBoqwTCO5LhOBTKwpacw2ucd8GU8NIenYD4fl0lCrVpPY7YG9baxWZVI6pglH-jwA1Odg2MsIPvHrTBPy53aQ6QA1f_l9zpVxnQme0JEpjAhyyRK5rZoURISnVeGuwWVBVAG8cKVy4qh9Vrn9QN2fVbjT_gn7FO03MaL9CtCOcAtas9ga3U" alt="Logo INSIM Business School" class="h-10 w-auto object-contain" data-stitch-original-src="e47ab48ff5df98b1===../../uploads/480706563_1059363556235737_8142920126947-54da7a.jpg">
+          </div>
+          <p class="text-body-sm text-light-inverse-on-surface text-pretty" data-design-text-token="body-sm">
+            Institut International de Management – Blida. Formation professionnelle, management et accompagnement des entreprises.
+          </p>
+        </div>
+
+        <!-- Column 2: Navigation -->
+        <div class="flex flex-col gap-gutter-sm">
+          <h3 class="font-title text-title-lg text-light-inverse-on-surface" data-design-text-token="title-lg">Navigation</h3>
+          <ul class="flex flex-col gap-gutter-xs text-body-sm">
+            <li><a href="#accueil" class="hover:text-light-inverse-primary transition-colors">Accueil</a></li>
+            <li><a href="#institut" class="hover:text-light-inverse-primary transition-colors">L&#39;Institut</a></li>
+            <li><a href="#formations" class="hover:text-light-inverse-primary transition-colors">Nos formations</a></li>
+            <li><a href="#entreprises" class="hover:text-light-inverse-primary transition-colors">Formation en entreprise</a></li>
+            <li><a href="#campus" class="hover:text-light-inverse-primary transition-colors">Vie de l&#39;institut</a></li>
+            <li><a href="#actualites" class="hover:text-light-inverse-primary transition-colors">Actualités</a></li>
+          </ul>
+        </div>
+
+        <!-- Column 3: Domains -->
+        <div class="flex flex-col gap-gutter-sm">
+          <h3 class="font-title text-title-lg text-light-inverse-on-surface" data-design-text-token="title-lg">Domaines</h3>
+          <ul class="flex flex-col gap-gutter-xs text-body-sm">
+            <li><a href="#formations" class="hover:text-light-inverse-primary transition-colors">Management et Gestion</a></li>
+            <li><a href="#formations" class="hover:text-light-inverse-primary transition-colors">Finance et Comptabilité</a></li>
+            <li><a href="#formations" class="hover:text-light-inverse-primary transition-colors">Commerce International &amp; Marketing</a></li>
+            <li><a href="#formations" class="hover:text-light-inverse-primary transition-colors">Ressources Humaines &amp; HSE</a></li>
+            <li><a href="#formations" class="hover:text-light-inverse-primary transition-colors">Informatique &amp; Banque</a></li>
+          </ul>
+        </div>
+
+        <!-- Column 4: Contact Blida -->
+        <div class="flex flex-col gap-gutter-sm">
+          <h3 class="font-title text-title-lg text-light-inverse-on-surface" data-design-text-token="title-lg">Campus de Blida</h3>
+          <ul class="flex flex-col gap-gutter-sm text-body-sm">
+            <li class="flex items-start gap-gutter-xs">
+              <span class="material-symbols-outlined text-title-lg shrink-0" aria-hidden="true">location_on</span>
+              <span>23, Avenue 11 Décembre 1960, Ben Boulaid, Arrêt El Djenina, Blida, Algérie</span>
+            </li>
+            <li class="flex items-center gap-gutter-xs">
+              <span class="material-symbols-outlined text-title-lg shrink-0" aria-hidden="true">call</span>
+              <span class="tabular-nums">0560 04 16 98 / 0560 04 16 94</span>
+            </li>
+            <li class="flex items-center gap-gutter-xs">
+              <span class="material-symbols-outlined text-title-lg shrink-0" aria-hidden="true">mail</span>
+              <span>insim.blida@gmail.com</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="mt-12 pt-gutter-lg border-t border-light-on-surface-variant flex flex-col sm:flex-row sm:items-center sm:justify-between gap-gutter-sm text-body-sm">
+        <p data-design-text-token="body-sm">INSIM Blida — Concept de site web institutionnel (non officiel, non approuvé par l&#39;établissement).</p>
+        <p data-design-text-token="body-sm">Proposition de transformation digitale par BITA Agency.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      // Dropdown navigation
+      const dropdownBtn = document.getElementById('nav-dropdown-btn');
+      const dropdownMenu = document.getElementById('nav-dropdown-menu');
+      const dropdownWrapper = document.getElementById('nav-dropdown-wrapper');
+
+      if (dropdownBtn && dropdownMenu) {
+        dropdownBtn.addEventListener('click', function () {
+          const isOpen = !dropdownMenu.classList.contains('hidden');
+          dropdownMenu.classList.toggle('hidden', isOpen);
+          dropdownBtn.setAttribute('aria-expanded', String(!isOpen));
+        });
+
+        document.addEventListener('click', function (e) {
+          if (dropdownWrapper && !dropdownWrapper.contains(e.target)) {
+            dropdownMenu.classList.add('hidden');
+            dropdownBtn.setAttribute('aria-expanded', 'false');
+          }
+        });
+      }
+
+      // Mobile drawer toggle
+      const mobileToggle = document.getElementById('mobile-menu-toggle');
+      const mobileDrawer = document.getElementById('mobile-nav-drawer');
+      if (mobileToggle && mobileDrawer) {
+        mobileToggle.addEventListener('click', function () {
+          const isOpen = !mobileDrawer.classList.contains('hidden');
+          mobileDrawer.classList.toggle('hidden', isOpen);
+          mobileToggle.setAttribute('aria-expanded', String(!isOpen));
+        });
+      }
+
+      // Training category filter pills
+      const filterPills = document.querySelectorAll('.filter-pill');
+      const programCards = document.querySelectorAll('.program-card');
+
+      filterPills.forEach(function (pill) {
+        pill.addEventListener('click', function () {
+          const selected = pill.getAttribute('data-filter');
+
+          filterPills.forEach(function (btn) {
+            btn.classList.remove('bg-light-primary', 'text-light-on-primary');
+            btn.classList.add('bg-light-surface-container-lowest', 'border', 'border-light-outline-variant', 'text-light-on-surface-variant');
+          });
+          pill.classList.remove('bg-light-surface-container-lowest', 'border', 'border-light-outline-variant', 'text-light-on-surface-variant');
+          pill.classList.add('bg-light-primary', 'text-light-on-primary');
+
+          programCards.forEach(function (card) {
+            const cat = card.getAttribute('data-category');
+            if (selected === 'all' || cat === selected) {
+              card.classList.remove('hidden');
+            } else {
+              card.classList.add('hidden');
+            }
+          });
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>
